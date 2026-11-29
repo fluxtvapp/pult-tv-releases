@@ -1,8 +1,8 @@
 {
-  "versionCode": 108,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/fluxtvapp/pult-tv-releases/releases/download/1.8/pult-1.8.apk",
-  "sha256": "656486d65a4c5fec7720f35609a5c5d5014bc0f113d5f85e870c6bcf205a5254",
-  "changelog": "Hot-fix: steadier on TV boxes.",
+  "versionCode": 109,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/fluxtvapp/pult-tv-releases/releases/download/1.9/pult-1.9.apk",
+  "sha256": "f1d959259be88fcb51bc1295d79ab4000946c4024853cfa93f2e5b324cca306b",
+  "changelog": "New: pick a channel's TV guide yourself — long-press OK on a channel → \"Channel's TV guide…\". Channel and group lists now wrap around.",
   "minSupported": 1
 }
