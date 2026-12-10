@@ -1,8 +1,8 @@
 {
-  "versionCode": 200,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/fluxtvapp/pult-tv-releases/releases/download/2.0/pult-2.0.apk",
-  "sha256": "7ee1816bb512d866fd344b69b4c2866b1114c42934bc0d7d5667abf0f15a1f74",
-  "changelog": "New look: lighter text over the picture, one focus style everywhere and a softer TV guide. Recordings now use the same keys as live TV.",
+  "versionCode": 201,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/fluxtvapp/pult-tv-releases/releases/download/2.1/pult-2.1.apk",
+  "sha256": "f53b25413ad8874bc1afad3040374b96440c937322e678d261773a2440df3ae0",
+  "changelog": "TV guide addresses can now be changed right in the list. The guide finishes updating in the background and no longer downloads while you watch; channels that lose connection or freeze now retry on their own.",
   "minSupported": 1
 }
